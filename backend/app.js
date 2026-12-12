@@ -26,13 +26,25 @@ app.use(helmet({
 }));
 
 // CORS Configuration
+
+// CORS Configuration
 const allowedOrigins = [
   process.env.FRONTEND_URL || 'http://localhost:5173',
+
+  // Production Vercel frontend
+  'https://placement-pro-five-indol.vercel.app',
+
+  // Additional Vercel deployment URL
+  'https://placement-oqpm8jjmb-ruchitha5813-1943.vercel.app',
+
+  // Local development
+  'http://localhost:5173',
   'http://localhost:5174',
   'http://localhost:3000',
   'http://127.0.0.1:5173',
   'http://127.0.0.1:5174'
 ];
+
 
 app.use(cors({
   origin: function (origin, callback) {
