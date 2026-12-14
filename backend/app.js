@@ -36,13 +36,16 @@ const allowedOrigins = [
 
   // Additional Vercel deployment URL
   'https://placement-oqpm8jjmb-ruchitha5813-1943.vercel.app',
+  // Android Capacitor
+  'https://localhost',
+  'capacitor://localhost',
 
   // Local development
   'http://localhost:5173',
   'http://localhost:5174',
   'http://localhost:3000',
   'http://127.0.0.1:5173',
-  'http://127.0.0.1:5174'
+  'http://127.0.0.1:5174',
 ];
 
 
